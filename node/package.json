@@ -1,0 +1,6 @@
+{
+  "name": "harbor-certainty",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" }
+}
